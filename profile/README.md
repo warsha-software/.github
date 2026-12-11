@@ -12,18 +12,3 @@ Warsha is a small software workshop in Egypt. We build websites, apps and intern
 ورشة برمجيات صغيرة في مصر. نبني المواقع والتطبيقات والأنظمة الداخلية للشركات المحلية، بالعربية والإنجليزية.
 
 </div>
-
-### What we build
-
-- Bilingual websites with a CMS you edit yourself
-- Order, booking and payment systems with admin panels
-- iOS and Android apps
-- Automation for repetitive work: orders, invoices, reports
-
-### How we work
-
-- A fixed price for an agreed scope
-- You own the code and the server it runs on
-- Arabic and English from day one
-
-**Stack:** Laravel, Filament, Next.js, Flutter
